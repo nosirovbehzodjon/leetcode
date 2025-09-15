@@ -1,0 +1,30 @@
+{
+  "name": "leetcode",
+  "version": "1.0.0",
+  "description": "solutions for leetcode questions",
+  "main": "index.js",
+  "dependencies": {
+    "typescript": "^5.9.2"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nosirovbehzodjon/leetcode.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nosirovbehzodjon/leetcode/issues"
+  },
+  "homepage": "https://github.com/nosirovbehzodjon/leetcode#readme",
+  "devDependencies": {
+    "cz-conventional-changelog": "^3.3.0"
+  },
+  "config": {
+    "commitizen": {
+      "path": "./node_modules/cz-conventional-changelog"
+    }
+  }
+}
